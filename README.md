@@ -1,0 +1,14 @@
+1) What is the difference between var, let, and const?
+Ans:In JavaScript, var is function-scoped, can be re-declared, and is hoisted with undefined. let is block-scoped, cannot be re-declared in the same block, and is hoisted but not initialized. const is also block-scoped, cannot be re-assigned or re-declared, though object or array contents can change. Generally, let is used for changing variables, const for constants, and var is mostly avoided.
+
+2) What is the difference between map(), forEach(), and filter()?
+Ans:In JavaScript, forEach(), map(), and filter() are array methods with different purposes. forEach() is used to execute a function on each element of an array but does not return a new array; it’s mainly for performing actions like logging or updating values. map() is used to transform each element and returns a new array containing the transformed values. filter() is used to select elements that meet a specific condition and returns a new array with only those elements. Essentially, forEach() is for iteration without returning, map() is for creating a new array with modified elements, and filter() is for creating a new array with only elements that satisfy a condition.
+
+3) What are arrow functions in ES6?
+Ans:Arrow functions in ES6 are a shorter and more concise way to write functions in JavaScript. They use the => syntax and allow you to define functions without the function keyword. Arrow functions are especially useful for writing small, simple functions because they can omit braces {} and the return keyword when there is a single expression.
+
+4) How does destructuring assignment work in ES6?
+Ans:Destructuring assignment in ES6 is a syntax that allows you to extract values from arrays or objects and assign them to variables in a single, concise statement. For arrays, you can unpack elements directly into variables, while for objects, you can extract properties by their names. It also supports default values, renaming variables, and skipping elements when needed. This makes code cleaner and more readable, as you no longer need to access each element or property individually.
+
+5) Explain template literals in ES6. How are they different from string concatenation?
+Ans:Template literals in ES6 are strings defined using backticks ` that allow embedding expressions directly with ${} and support multi-line text without extra characters. Unlike traditional string concatenation, which uses + to join strings and \n for new lines, template literals make code cleaner, more readable, and easier to write, especially when combining variables or expressions within a string.
